@@ -214,7 +214,7 @@ export default function ProfessionalPortfolio() {
             <div className="work-text"><p className="tag">02 / MOTION ACQUISITION</p><h3>WheelAthlete</h3><p>Two synchronized wheel-mounted IMUs and a Windows workflow for recording, checking and exporting wheelchair motion data.</p><JumpLink href="/wheelathlete/">See how it works</JumpLink></div>
           </article>
         </div>
-        <div className="work-side"><JumpLink href="https://github.com/NnopponS/ReachSenseAI" external>ReachSenseAI · magnetic sensing project</JumpLink><JumpLink href={github} external>All public work on GitHub</JumpLink></div>
+        <div className="work-side"><JumpLink href="https://github.com/NnopponS/ReachSenseAI" external>ReachSenseAI · magnetic sensing project</JumpLink><JumpLink href="/imp-plan/" external>Imp Plan · The Devil’s Plan fan games</JumpLink><JumpLink href={github} external>All public work on GitHub</JumpLink></div>
       </section>
       <Story />
       <section className="research block" id="research">
